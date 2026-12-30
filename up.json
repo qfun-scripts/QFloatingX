@@ -1,9 +1,9 @@
 {
-  "version": "2.7.7",
+  "version": "2.7.8",
   "versionType": "正式版",
   "updateType": "全量",
-  "updateTime": "2026-12-25 09:35:00",
-  "changelog": "- **新增历史头像管理**：查看 QQ 历史头像记录\n- **新增特别关心管理**：集中管理特别关心联系人\n- **悬浮窗与运行性能优化**：优化代码结构与运行性能\n- 修复主题刷新时调用 View 不存在的 getTag(String) 与未定义常量导致的崩溃",
+  "updateTime": "2026-12-31 01:25:00",
+  "changelog": "- **更新地址迁移**：仓库迁至 qfun-scripts 组织，脚本更新与项目主页地址同步切换",
   "files": [
     "API/browser/Browser.java",
     "API/browser/QZone.java",
@@ -42,7 +42,7 @@
     "API/core/Core.java": "b790ec2cdc6ba68e9e08d55dc1c148fb4a7dec9687df84538cc2f9cdd28a6936",
     "API/core/Entry.java": "954bd531e7484c54e42815b3536efbd6071ab3536be58a40e9d98d65002d42d5",
     "API/core/UiTools.java": "d30ca41d1fdd492ccc9d2819eaa4643af80eabe751a447062815901c1870ffc8",
-    "API/core/Updater.java": "5e9d5811a190c0105b9c928f05827660873830ac537542d6eabd52c2c8611c95",
+    "API/core/Updater.java": "51c45ee0314805feb80289d69cdfcd93d3956ef55a17195fc4d84d70ed9daff2",
     "API/feature/DoubleMsg.java": "6d7a0f4fab82c5491cd0826148189a99c162767319f3dd276c32dee917bab069",
     "API/feature/FaceHistory.java": "a9f408cc659c6568540d58b9982b2647ad57b196b88bb56334fa2c94aa6cc805",
     "API/feature/MockLocation.java": "f8cbf1621a9a1833b5b25c58a7a689184efeaf8c7aee63a7ab2857c2895c89db",
@@ -54,7 +54,7 @@
     "API/plugin/KeepAlive.java": "2c800ce6fadc90816982cd616e8ee4bca8a186249a56146c4af092d1f7854c12",
     "API/plugin/RuntimeStatus.java": "1e55fa3ec22666f8639ab43d0788f6a74f350d377b5f76c5edd44711b8491ade",
     "API/settings/Backup.java": "515942320470d9152eeb5fcef52733a0795a97fc88714830fa1d44e355ef270f",
-    "API/settings/Settings.java": "95dd12294d4d1bf28d4956cd85a1ba986284f3f47fa669d20a75ac452b907fea",
+    "API/settings/Settings.java": "2c35c75401eb88f614f7f11ce825e30821833da94c65044ce9d3257cb84d006c",
     "API/settings/SettingsPages.java": "aca89e46c0fbbc56832aeeec267e918e24749d2a028c3efbfbd559dba607e4ff",
     "API/settings/SettingsSearch.java": "e4c8ee7f88138618cbd3de3434d375c0f4737a9b6102c44cb83b3a4a3d59d9f8",
     "API/widget/ColorPicker.java": "66016ae2502959fb0a9db2a73f4125598bc7aabbbf7718513f28f6126cf56a1f",
@@ -64,8 +64,8 @@
     "API/window/Lists.java": "433652e80e7257ea15c1230b8e9566d567d98d9dcd6564fb24c8566a56650e25",
     "API/window/Markdown.java": "05d40f9836eb32fe654b20ddb8280c301bcffbd67baec3e0dd316c1bb8e3bfac",
     "API/window/Menu.java": "a08163feb0755f98149ef40a388db8506987b6155f88c6ff709a0e8c55a71402",
-    "info.prop": "18bd33344fe592a13b73c94fc8a5f7b1707f51ed619f1f44c6d7ef7e22a1e968",
+    "info.prop": "6351ab48d6539fc6d64cddd65b5ff4e63b2dbdf071635a57b2683471c565d10c",
     "main.java": "5355e3851ec9d77c7082d82ccaa314e37bd3542c7b36ef56ca61bbb7ce611de5",
-    "更新日志.txt": "44696ebf6b20b7eb2046e74692881932f8f0d68300bcb84946bd20dfce5271ef"
+    "更新日志.txt": "23b2f10b80da9b3056afd45d6f1708c6cf76a4c4f22b53609abe45deb6f20049"
   }
 }
