@@ -2010,9 +2010,9 @@ void buildSettingsBottomArea(Activity activity) {
     projectBtn.setOnClickListener(new View.OnClickListener() {
         public void onClick(View view) {
             vibrate(activity, 32);
-            showSettingsConfirmDialog(activity, "即将打开项目主页", "https://github.com/xunyyds/QFloatingX", new Runnable() {
+            showSettingsConfirmDialog(activity, "即将打开项目主页", "https://github.com/qfun-scripts/QFloatingX", new Runnable() {
                 public void run() {
-                    openSettingsExternalBrowser(activity, "https://github.com/xunyyds/QFloatingX");
+                    openSettingsExternalBrowser(activity, "https://github.com/qfun-scripts/QFloatingX");
                 }
             });
         }

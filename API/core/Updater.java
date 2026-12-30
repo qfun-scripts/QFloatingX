@@ -104,7 +104,7 @@ void migrateUpdateChannelOnce() {
 }
 
 String[] buildMirrorUrlsOn(String branch, String relativePath, boolean useGitee) {
-    String githubRaw = "https://raw.githubusercontent.com/xunyyds/QFloatingX/" + branch + "/" + relativePath;
+    String githubRaw = "https://raw.githubusercontent.com/qfun-scripts/QFloatingX/" + branch + "/" + relativePath;
     String[] mirrorHosts = {"gh.07150721.xyz", "ghpxy.hwinzniej.top", "ghf.无名氏.top", "gh.chjina.com", "js.jiangss.shop", "ghproxy.icu"};
     int extra = useGitee ? 1 : 0;
     String[] urls = new String[1 + mirrorHosts.length + extra];

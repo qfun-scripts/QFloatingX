@@ -29,7 +29,7 @@
 ```
 
 更新器 `buildMirrorUrls()` 会拼接成
-`raw.githubusercontent.com/xunyyds/QFloatingX/QF/<path>` 去下载，
+`raw.githubusercontent.com/qfun-scripts/QFloatingX/QF/<path>` 去下载，
 再按 `checksums` 里的 SHA-256 校验后覆盖到插件目录。
 
 因此 `QF` 分支上：
@@ -98,7 +98,7 @@ git push origin main
 
 `icon.zip` 虽然**不进 `up.json` 的 `files` 清单**，但**会被客户端主动下载**：
 `api.java` 的 `performDownloadAndUnzip()` 走 `buildMirrorUrlsOn("QF", "icon.zip", true)`，
-直接拼出 `raw.githubusercontent.com/xunyyds/QFloatingX/QF/icon.zip`。
+直接拼出 `raw.githubusercontent.com/qfun-scripts/QFloatingX/QF/icon.zip`。
 所以 `icon.zip` 必须在 **`QF` 分支根目录**常驻，且 `main` 同步保留一份作为源，
 两边内容必须一致——否则图标缺失时下到的包与源码不符。
 

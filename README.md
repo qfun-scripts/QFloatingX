@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Java | Kotlin](https://img.shields.io/badge/Java%20%7C%20Kotlin-orange.svg) ![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-brightgreen.svg) ![Stars](https://img.shields.io/github/stars/xunyyds/QFloatingX.svg) ![Commits](https://img.shields.io/github/commit-activity/t/xunyyds/QFloatingX.svg)
+![Java | Kotlin](https://img.shields.io/badge/Java%20%7C%20Kotlin-orange.svg) ![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-brightgreen.svg) ![Stars](https://img.shields.io/github/stars/qfun-scripts/QFloatingX.svg) ![Commits](https://img.shields.io/github/commit-activity/t/qfun-scripts/QFloatingX.svg)
 
 </div>
 

@@ -23,4 +23,4 @@
 
 在任何基于本项目或其修改版的公开版本中，请保留原项目的版权声明和开源许可证，并在显著位置注明：
 作者：ᗜ×ᗜ
-项目地址：https://github.com/xunyyds/QFloatingX
+项目地址：https://github.com/qfun-scripts/QFloatingX
